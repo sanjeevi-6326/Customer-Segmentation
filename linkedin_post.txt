@@ -1,0 +1,13 @@
+👥 Customer Segmentation with RFM
+
+I grouped 120 customers (sample data) by Recency, Frequency and Monetary value.
+
+🏆 Champions and Loyal: 63.4% of sales
+⚠️ At Risk: 30 customers, 25.3% of sales
+🎯 My recommendation: win back the At Risk group first
+
+My takeaway: different customers need different actions.
+
+GitHub: [your repo link]
+
+#RFM #CustomerSegmentation #Python #DataAnalytics #BTech #AIandDS #LearningInPublic
